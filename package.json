@@ -1,0 +1,33 @@
+{
+  "name": "opencode-openai-vision-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that gives OpenCode (and other MCP clients) image/vision support through any OpenAI-compatible endpoint such as an OmniRoute or LiteLLM gateway.",
+  "type": "module",
+  "bin": {
+    "opencode-openai-vision-mcp": "server.js"
+  },
+  "main": "server.js",
+  "files": [
+    "server.js"
+  ],
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "opencode",
+    "mcp",
+    "model-context-protocol",
+    "vision",
+    "image",
+    "openai-compatible",
+    "omniroute",
+    "litellm"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "local": {
+      "type": "local",
+      "command": ["node", "/absolute/path/to/opencode-openai-vision-mcp/server.js"],
+      "enabled": true,
+      "environment": {
+        "VISION_BASE_URL": "http://localhost:20128/v1",
+        "VISION_API_KEY": "YOUR_GATEWAY_API_KEY",
+        "VISION_MODEL": "your-vision-model-or-alias"
+      }
+    }
+  }
+}

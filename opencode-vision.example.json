@@ -1,0 +1,6 @@
+{
+  "models": [
+    "your-provider/*"
+  ],
+  "imageAnalysisTool": "local_vision"
+}
